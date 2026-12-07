@@ -1,7 +1,14 @@
+import Layout from "../components/layout";
+import Header from "../components/header";
+import Booklist from "../components/Booklist";
+
 const Home = () => {
-    return (<h1>
-        Go home
-    </h1>);
+    return (
+        <Layout>
+           
+            <Booklist/>
+        </Layout>
+    );
 }
  
 export default Home;
